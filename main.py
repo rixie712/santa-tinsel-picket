@@ -1,12 +1,12 @@
-"""Santa late delivery excuse, revised after Gemini review.
+"""Santa late delivery excuse, Astra-reviewed.
 
-Gemini's unionised elves kept, with the air fryer making
-the doorstep scene concrete."""
+Astra kept the unionised elves and dropped the random air
+fryer tag for a tighter Santa-specific escalation."""
 
 import os
 
 LINE = (
-    "Sorry I'm late: the elves unionized, demanded a cooling-off period per hemisphere, and I refuse to cross a tinsel picket line for an air fryer."
+    "Sorry I'm late - the elves unionized, the reindeer filed a noise complaint, and and one chimney insisted on a scheduled delivery window."
 )
 
 
