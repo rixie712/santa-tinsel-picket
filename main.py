@@ -1,4 +1,4 @@
-"""Santa late delivery excuse, first draft after Gemini review.
+"""Santa late delivery excuse, revised after Gemini review.
 
 Gemini's unionised elves kept, with the air fryer making
 the doorstep scene concrete."""
